@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - CineDev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fale Comigo</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <section style="padding: 50px;">
+        <form id="formContato">
+            <input type="text" id="nome" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu E-mail" required>
+            <textarea id="mensagem" placeholder="Sua Mensagem" rows="5"></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById('formContato').addEventListener('submit', function(event) {
+            event.preventDefault(); // Impede a página de recarregar
+            
+            const nome = document.getElementById('nome').value;
+            
+            // A "Mágica": Um alerta personalizado
+            alert("Obrigado, " + nome + "! Sua mensagem foi enviada com sucesso (simulação).");
+            
+            this.reset(); // Limpa o formulário
+        });
+    </script>
+</body>
+</html>
